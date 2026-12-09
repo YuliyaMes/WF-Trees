@@ -1,0 +1,6 @@
+карот:ROOT/к:SUFF/і:END
+мач:ROOT/ы:SUFF/ць:SUFF
+чарв:ROOT/як:SUFF
+лят:ROOT/а:SUFF/ць:SUFF
+мац:ROOT/ав:SUFF/а:SUFF/ць:SUFF
+рас:ROOT/ці:SUFF

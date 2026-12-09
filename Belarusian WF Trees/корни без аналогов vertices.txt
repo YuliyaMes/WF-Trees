@@ -1,0 +1,8 @@
+фарб:ROOT/ав:SUFF/а:SUFF/ць:SUFF
+цікав:ROOT/і:SUFF/ць:SUFF
+шыр:ROOT/ы:SUFF/ць:SUFF
+ездз:ROOT/і:SUFF/ць:SUFF
+цяж:ROOT/э:SUFF/ць:SUFF
+тлусц:ROOT/і:SUFF/ць:SUFF
+цікав:ROOT/і:SUFF/ць:SUFF
+здрадз:ROOT/і:SUFF/ць:SUFF
